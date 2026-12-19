@@ -8,7 +8,7 @@
 
   <link rel="canonical" href="https://blastgamerz4022.github.io/Bhaipor-Dour/" />
 <meta property="og:title" content="Runner Of Bengal | The Blast Studios" />
-<meta property="og:description" content="Play Runner Of Bengal as Bhaipo or Didi, grab 20-second coin magnets, and outrun the ED Officer." />
+<meta property="og:description" content="Play Runner Of Bengal as Bhaipo or Didi, grab 10-second coin magnets, and outrun the ED Officer." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://blastgamerz4022.github.io/Bhaipor-Dour/" />
 <script type="application/ld+json">
@@ -90,7 +90,7 @@
       margin-bottom: 2px;
     }
 
-    /* MAGNET 20s TIMER BAR */
+    /* MAGNET 10s TIMER BAR */
     #magnetHud {
       position: absolute;
       top: max(12px, env(safe-area-inset-top));
@@ -791,7 +791,7 @@
   <div id="magnetHud">
     <div class="mag-top">
       <span>&#129522; MAGNET</span>
-      <span class="mag-time" id="magnetTimeText">5.0s</span>
+      <span class="mag-time" id="magnetTimeText">10.0s</span>
     </div>
     <div class="mag-bar-bg">
       <div class="mag-bar-fill" id="magnetBarFill"></div>
@@ -815,7 +815,7 @@
     <div class="menu-card">
       <div class="studio-pill"><span class="studio-dot"></span>Games from The Blast Studios</div>
       <div class="game-logo">RUNNER OF BENGAL</div>
-      <div class="game-tagline">Kolkata Street &amp; Metro Endless Runner</div>
+      <div class="game-tagline">Kolkata Street &amp;  Endless Runner</div>
 
       <div class="menu-btn-row">
         <button class="btn btn-play" onclick="startGame()">&#9654; START</button>
@@ -873,7 +873,7 @@
         <li><strong>PC Controls:</strong> A / D or &larr; / &rarr; to switch lanes, W / &uarr; / Space to Jump, S / &darr; for 360&deg; Roll.</li>
         <li><strong>Jump Over:</strong> Yellow Ambassador Taxis &amp; Kolkata Police Barricades.</li>
         <li><strong>Dodge or Roll Under:</strong> L238 Ashok Leyland Buses cannot be jumped over; roll under high Metro barricades.</li>
-        <li><strong>Magnet Power-Up:</strong> Grab the glowing red magnet to pull coins from all 3 lanes for <strong>20 seconds</strong>.</li>
+        <li><strong>Magnet Power-Up:</strong> Grab the glowing red magnet to pull coins from all 3 lanes for <strong>10 seconds</strong>.</li>
         <li><strong>Leaderboard:</strong> Collect Rupees &amp; cover distance to climb the Top 20 Global Leaderboard.</li>
       </ul>
       <button class="btn btn-play" onclick="closeInstructions()">GOT IT</button>
@@ -1371,7 +1371,7 @@ let isRolling = false;
 let rollTimer = 0;
 const ROLL_DURATION = 0.65;
 
-const MAGNET_DURATION = 20.0;
+const MAGNET_DURATION = 10.0;
 let magnetTimer = 0;
 let lastMagWarnSec = 4;
 let wavesSinceMagnet = 0;
@@ -2734,7 +2734,7 @@ function animate() {
       r.elbowR.rotation.set(-0.95 - Math.max(0, -s) * 0.35, 0, 0);
     }
 
-    // Magnet 20s Countdown Timer & Orbit Aura
+    // Magnet 10s Countdown Timer & Orbit Aura
     if (magnetTimer > 0) {
       magnetTimer = Math.max(0, magnetTimer - dt);
       magnetAura.visible = true;
